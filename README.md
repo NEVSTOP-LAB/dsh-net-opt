@@ -3,6 +3,8 @@
 
 # dsh-net-opt
 
+[![DSH compatibility](https://github.com/NEVSTOP-LAB/dsh-net-opt/actions/workflows/dsh-compat.yml/badge.svg)](https://github.com/NEVSTOP-LAB/dsh-net-opt/actions/workflows/dsh-compat.yml)
+
 DSH（DeepSeek Harness）宿主插件：解决 provider 请求「连接经常失败」的问题。
 
 ## 已验证解决的问题
